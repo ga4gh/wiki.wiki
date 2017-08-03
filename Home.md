@@ -4,6 +4,10 @@ This is a wiki space for the GA4GH Containers and Workflows Task Team (and poten
 
 These standards are really inspired by large-scale, distributed compute projects including, for example, the [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds as though they provide common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "FAIR" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
 
+## Presentation
+
+See this [presentation](https://docs.google.com/presentation/d/1o_ZDTGVS243pNu_CKJqW1krPHvq5-mCjkLzbT3Lx7bA/edit#slide=id.p) for an overview of what we do.
+
 ## Standards
 
 Our API standards are defined in Protocol Buffers 3 (and Swagger YAML) in repositories within the GA4GH GitHub organization:
