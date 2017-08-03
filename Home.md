@@ -1,0 +1,61 @@
+# Containers and Workflows Task Team
+
+This is a wiki space for the GA4GH Containers and Workflows Task Team (and potentially other projects that need wiki space.  Our group focuses on API standards (and implementations) that make it easier to "send the algorithms to the data".  Specifically, we have 4 API standards that allow you to share tools/workflows (TRS), execute individual jobs on clouds using a standard API (TES), run full CWL/WDL workflows on execution platforms (WES), and read/write data objects across clouds in an agnostic way (DOS). 
+
+These standards are really inspired by large-scale, distributed compute projects including, for example, the [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds as though they provide common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "FAIR" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
+
+## Standards
+
+Our API standards are defined in Protocol Buffers 3 (and Swagger YAML) in repositories within the GA4GH GitHub organization:
+
+### Tool Registry Service (TRS)
+
+Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows.
+
+Repo: https://github.com/ga4gh/tool-registry-schemas
+
+Primary Implementation: Dockstore.org, https://dockstore.org
+
+### Task Execution Service (TES)
+
+Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way.
+
+Repo: https://github.com/ga4gh/task-execution-schemas
+
+Primary Implementation: Funnel, https://github.com/ohsu-comp-bio/funnel
+
+### Workflow Execution Service (WES)
+
+Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way.
+
+Repo: https://github.com/ga4gh/workflow-execution-schemas
+
+Primary Implementation: https://github.com/common-workflow-language/workflow-service
+
+### Data Object Service (DOS)
+
+Read and write data objects across object stores in a cloud-agnostic way.
+
+Repo: https://github.com/ga4gh/data-object-schemas
+
+## Meetings
+
+We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
+
+* [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/#!forum/ga4gh-dwg-containers-workflows) for discussion and meeting announcements
+* [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit)
+* [Upcoming talks](http://signupgenius.com/go/30e044da4ab2ea2fb6-sign ): please sign up here if you would like to lead a discussion!
+
+Call-in information:
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/231185430 
+
+Or join by phone: 
+
+     +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) 
+     +1 855 880 1246 (US Toll Free) 
+     +1 877 369 0926 (US Toll Free) 
+
+     Meeting ID: 231 185 430 
+     International numbers available: 
+https://zoom.us/zoomconference?m=NeOyn9NS9Yq9PWkltnbNQCVIXfGIKOTG 
