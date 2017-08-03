@@ -42,6 +42,17 @@ Read and write data objects across object stores in a cloud-agnostic way.
 
 Repo: https://github.com/ga4gh/data-object-schemas
 
+## Our Multi-year Plan
+
+See this [document](https://docs.google.com/document/d/1p7j0AY5CoiQccMTYnjC66OatDau50mbu6xW7cTNPoaI/edit) that describes our plans for the next couple years.
+
+## GA4GH-DREAM Infrastructure Challenges
+
+We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) to test our API standards and workflow sharing process.  Essentially, we are attempting to demonstrate API and process FAIR-compliance.  This is a multi-phase effort with the first two challenges focusing on tool and workflow portability and reproducibility.
+
+* [Tool Execution Challenge](http://synapse.org/GA4GHToolExecutionChallenge)
+* [Workflow Execution Challenge](https://www.synapse.org/WorkflowChallenge)
+
 ## Meetings
 
 We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
