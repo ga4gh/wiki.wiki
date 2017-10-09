@@ -4,7 +4,7 @@ This is a wiki space for the GA4GH Containers and Workflows Task Team (and poten
 
 These standards are really inspired by large-scale, distributed compute projects including, for example, [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds via common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "[FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/)" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
 
-## 5th GA4GH Plenary in Orlando
+## GA4GH 5th Plenary in Orlando
 
 This meeting runs Oct 15-17th and the Cloud Workstream has a breakout session for most of the 15th.
 
