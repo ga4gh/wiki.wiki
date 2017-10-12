@@ -12,7 +12,9 @@ For our agenda see [here](https://docs.google.com/document/d/1v-hTt-ZUtxJpk8kjOq
 
 For the general conference agenda see [here](https://broadinstitute.swoogo.com/ga4gh5thplenary/agenda)
 
-If you can, please consider attending (in person or remotely).  You can watch it remotely live [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ/live)
+If you can, please consider attending (in person or remotely).  You can watch the Plenary remotely live [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ/live)
+
+You can join the Cloud Workstream on the 15th in person at the Lake Eola A Room, Hilton Orlando or online at https://zoom.us/j/8407211949.
 
 ## Presentation
 
