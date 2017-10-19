@@ -86,7 +86,3 @@ Or join by phone:
      Meeting ID: 231 185 430 
      International numbers available:  https://zoom.us/zoomconference?m=NeOyn9NS9Yq9PWkltnbNQCVIXfGIKOTG 
 
-## GA4GH Pages
-
-* [GA4GH Task Team page](http://www.ga4gh.org/#/cwf-team)
-* [Main GA4GH site](http://genomicsandhealth.org/working-groups/our-work/containers-and-workflows)
