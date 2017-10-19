@@ -1,4 +1,4 @@
-# Containers and Workflows Task Team
+# GA4GH Cloud Work Stream
 
 This is a wiki space for the GA4GH Containers and Workflows Task Team (and potentially other GA4GH projects that need wiki spaces).  Our group focuses on API standards (and implementations) that make it easier to "send the algorithms to the data".  Specifically, we have 4 API standards that allow you to share tools/workflows (TRS), execute individual jobs on clouds using a standard API (TES), run full CWL/WDL workflows on execution platforms (WES), and read/write data objects across clouds in an agnostic way (DOS). 
 
