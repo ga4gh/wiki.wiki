@@ -4,18 +4,6 @@ This is a wiki space for the [GA4GH](https://www.ga4gh.org/) Cloud Work Stream (
 
 These standards are really inspired by large-scale, distributed compute projects including, for example, [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds via common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "[FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/)" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
 
-## GA4GH 5th Plenary in Orlando
-
-This meeting runs Oct 15-17th and the Cloud Workstream has a breakout session for most of the 15th.
-
-For our agenda see [here](https://docs.google.com/document/d/1v-hTt-ZUtxJpk8kjOqU7-IyasIMkU5A0kNLkDbzKhZY/edit)
-
-For the general conference agenda see [here](https://broadinstitute.swoogo.com/ga4gh5thplenary/agenda)
-
-If you can, please consider attending (in person or remotely).  You can watch the Plenary remotely live [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ/live)
-
-You can join the Cloud Workstream on the 15th in person at the Lake Eola A Room, Hilton Orlando or online at https://zoom.us/j/8407211949.
-
 ## Presentation
 
 See this [presentation](https://docs.google.com/presentation/d/1o_ZDTGVS243pNu_CKJqW1krPHvq5-mCjkLzbT3Lx7bA/edit#slide=id.p) for an overview of what we do.
@@ -67,6 +55,8 @@ We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) 
 
 ## Meetings
 
+### Weekly Work Stream Meeting
+
 We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
 
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
@@ -85,4 +75,16 @@ Or join by phone:
 
      Meeting ID: 697 179 7978
      International numbers available:  https://zoom.us/zoomconference?m=NeOyn9NS9Yq9PWkltnbNQCVIXfGIKOTG 
+
+## Past Meetings
+
+### GA4GH 5th Plenary in Orlando
+
+This meeting happened Oct 15-17th and the Cloud Work Stream had a breakout session for most of the 15th.
+
+For our agenda see [here](https://docs.google.com/document/d/1v-hTt-ZUtxJpk8kjOqU7-IyasIMkU5A0kNLkDbzKhZY/edit)
+
+For the general conference agenda see [here](https://broadinstitute.swoogo.com/ga4gh5thplenary/agenda)
+
+If you were not able to attend you can watch the Plenary recording [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ)
 
