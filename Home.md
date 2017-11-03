@@ -69,13 +69,13 @@ We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) 
 
 We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
 
-* [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/#!forum/ga4gh-dwg-containers-workflows) for discussion and meeting announcements
+* [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
 * [Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8) [Agendas and notes (old)](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) 
 * [Upcoming talks](http://signupgenius.com/go/30e044da4ab2ea2fb6-sign ): please sign up here if you would like to lead a discussion!
 
 Call-in information:
 
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/231185430 
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/6971797978
 
 Or join by phone: 
 
@@ -83,6 +83,6 @@ Or join by phone:
      +1 855 880 1246 (US Toll Free) 
      +1 877 369 0926 (US Toll Free) 
 
-     Meeting ID: 231 185 430 
+     Meeting ID: 697 179 7978
      International numbers available:  https://zoom.us/zoomconference?m=NeOyn9NS9Yq9PWkltnbNQCVIXfGIKOTG 
 
