@@ -60,7 +60,7 @@ We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) 
 We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
 
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
-* [Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8) [Agendas and notes (old)](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) 
+* [Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8) (old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
 * [Upcoming talks](http://signupgenius.com/go/30e044da4ab2ea2fb6-sign ): please sign up here if you would like to lead a discussion!
 
 Call-in information:
