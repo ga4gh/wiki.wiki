@@ -36,11 +36,29 @@ Repo: https://github.com/ga4gh/workflow-execution-schemas
 
 Primary Implementation: https://github.com/common-workflow-language/workflow-service
 
+Other Resources:
+Core consonance utilities for scheduling, reporting on, and provisioning VMs for workflows
+https://github.com/Consonance/consonance
+
 ### Data Object Service (DOS)
 
 Read and write data objects across object stores in a cloud-agnostic way.
 
 Repo: https://github.com/ga4gh/data-object-schemas
+
+Other Implementations: 
+Observe various data stores and provide a DOS interface for access.
+https://github.com/ohsu-comp-bio/dos_connect
+
+Download DOS data via the command line.
+https://github.com/david4096/dos-downloader
+
+Provides GA4GH DOS methods for data in indexd
+https://github.com/david4096/dos-gdc-lambda/
+
+Access Genomic Data Commons data using GA4GH libraries
+https://github.com/david4096/dos-gdc-lambda/
+
 
 ## Our Multi-year Plan
 
