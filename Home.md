@@ -59,6 +59,17 @@ https://github.com/david4096/dos-gdc-lambda/
 Access Genomic Data Commons data using GA4GH libraries
 https://github.com/david4096/dos-gdc-lambda/
 
+### Live Demos
+
+#### GDC (production)
+
+How to use this
+examples Jupyter notebook
+DOS client calls
+
+#### Indexd (commons instance)
+
+#### HCA (Commons instance)
 
 ## Our Multi-year Plan
 
