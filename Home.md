@@ -53,8 +53,9 @@ https://github.com/ohsu-comp-bio/dos_connect
 Download DOS data via the command line.
 https://github.com/david4096/dos-downloader
 
-Provides GA4GH DOS methods for data in indexd
+Provides GA4GH DOS methods for data in NCI GDC
 https://github.com/david4096/dos-gdc-lambda/
+Service available at https://dos-gdc.ucsc-cgp-dev.org
 
 Access Genomic Data Commons data using GA4GH libraries
 https://github.com/david4096/dos-gdc-lambda/
