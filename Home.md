@@ -10,7 +10,7 @@ See this [presentation](https://docs.google.com/presentation/d/1o_ZDTGVS243pNu_C
 
 ## Standards
 
-Our API standards are defined in Protocol Buffers 3 (and Swagger YAML) in repositories within the GA4GH GitHub organization:
+Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward OpenAPI 3.0) in repositories within the GA4GH GitHub organization:
 
 ### Tool Registry Service (TRS)
 
