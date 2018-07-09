@@ -60,6 +60,10 @@ Service available at https://dos-gdc.ucsc-cgp-dev.org
 Access Genomic Data Commons data using GA4GH libraries
 https://github.com/david4096/dos-gdc-lambda/
 
+### Security Considerations
+If a security issue with any of the above specifications is realised please send an email to 
+<security-notification@ga4gh.org> detailing your concerns.
+
 ## Our Multi-year Plan
 
 See this [document](https://docs.google.com/document/d/1p7j0AY5CoiQccMTYnjC66OatDau50mbu6xW7cTNPoaI/edit) that describes our plans for the next couple years.
