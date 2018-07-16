@@ -71,6 +71,9 @@ For the current phase of development there is a procedure in place to approve ch
 
 Changes for the release are to be approved by four developers - Marcus Kinsella (HCA), Jeff Gentry (Broad Institute), James Eddy (Sage Bionetworks), Peter Amstutz (Veritas Genetics). In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
 
+### Long Term Voting Process
+GA4GH has a number of Driver Projects. Each of those associated with the Cloud Work Stream will nominate a representative. None of these may vote against a proposed change for it to proceed. In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
+
 ## Our Multi-year Plan
 
 See this [document](https://docs.google.com/document/d/1p7j0AY5CoiQccMTYnjC66OatDau50mbu6xW7cTNPoaI/edit) that describes our plans for the next couple years.
