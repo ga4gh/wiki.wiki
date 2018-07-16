@@ -60,9 +60,16 @@ Service available at https://dos-gdc.ucsc-cgp-dev.org
 Access Genomic Data Commons data using GA4GH libraries
 https://github.com/david4096/dos-gdc-lambda/
 
+## Standards Maintenance
+
 ### Security Considerations
 If a security issue with any of the above specifications is realised please send an email to 
 <security-notification@ga4gh.org> detailing your concerns.
+
+### WES v1.0 / Testbed Voting Procedure
+For the current phase of development there is a procedure in place to approve changes related to WES and for it's 1.0 release. The issues and PRs are available to view on the [WES GitHub Site](https://github.com/ga4gh/workflow-execution-service-schemas/issues).
+
+Changes for the release are to be approved by four developers - Marcus Kinsella (HCA), Jeff Gentry (Broad Institute), James Eddy (Sage Bionetworks), Peter Amstutz (Veritas Genetics). In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
 
 ## Our Multi-year Plan
 
