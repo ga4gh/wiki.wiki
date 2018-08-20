@@ -89,7 +89,7 @@ We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) 
 
 ### Weekly Work Stream Meeting
 
-We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
+We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month, 2pm Pacific time on the last Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
 
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
 * [2018 Agenda and notes](https://docs.google.com/document/d/1UyXjHAaqYew4WwgdbJoJCLiWIBslsgWi89GT0xPkI4E/edit#), [2017 Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8), old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
