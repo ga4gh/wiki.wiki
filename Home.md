@@ -1,6 +1,6 @@
 # GA4GH Cloud Work Stream
 
-This is a wiki space for the [GA4GH](https://www.ga4gh.org/) Cloud Work Stream (and potentially other GA4GH projects that need wiki spaces).  Our group focuses on API standards (and implementations) that make it easier to "send the algorithms to the data".  Specifically, we have 4 API standards that allow you to share tools/workflows (TRS), execute individual jobs on clouds using a standard API (TES), run full CWL/WDL workflows on execution platforms (WES), and read/write data objects across clouds in an agnostic way (DOS). 
+This is a wiki space for the [GA4GH](https://www.ga4gh.org/) Cloud Work Stream (and potentially other GA4GH projects that need wiki spaces).  Our group focuses on API standards (and implementations) that make it easier to "send the algorithms to the data".  Specifically, we have 4 API standards that allow you to share tools/workflows (TRS), execute individual jobs on clouds using a standard API (TES), run full CWL/WDL workflows on execution platforms (WES), and read/write data objects across clouds in an agnostic way (DOS, soon to be renamed DRS). 
 
 These standards are really inspired by large-scale, distributed compute projects including, for example, [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds via common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "[FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/)" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
 
@@ -42,7 +42,7 @@ https://github.com/Consonance/consonance
 
 ### Data Object Service (DOS)
 
-Read and write data objects across object stores in a cloud-agnostic way.
+Read and write data objects across object stores in a cloud-agnostic way. This will be renamed Data Retrieval Service (DRS) in the near future.
 
 Repo: https://github.com/ga4gh/data-object-schemas
 
@@ -92,6 +92,7 @@ We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) 
 We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the first Monday of every month, 2pm Pacific time on the last Monday of every month).  We invite anyone interested in these standards and/or the systems that implement them to join us on these calls.
 
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
+* [Current Agenda and notes](https://w3id.org/ga4gh/minutes/cloud)
 * [2018 Agenda and notes](https://docs.google.com/document/d/1UyXjHAaqYew4WwgdbJoJCLiWIBslsgWi89GT0xPkI4E/edit#), [2017 Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8), old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
 * [Upcoming talks](http://signupgenius.com/go/30e044da4ab2ea2fb6-sign ): please sign up here if you would like to lead a discussion!
 
