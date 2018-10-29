@@ -40,20 +40,20 @@ Other Resources:
 Core consonance utilities for scheduling, reporting on, and provisioning VMs for workflows
 https://github.com/Consonance/consonance
 
-### Data Object Service (DOS)
+### Data Repository Service (DRS)
 
-Read and write data objects across object stores in a cloud-agnostic way. This will be renamed Data Retrieval Service (DRS) in the near future.
+Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way.
 
-Repo: https://github.com/ga4gh/data-object-schemas
+Repo: https://github.com/ga4gh/data-repository-service-schemas
 
 Other Implementations: 
-Observe various data stores and provide a DOS interface for access.
+Observe various data stores and provide a DRS interface for access.
 https://github.com/ohsu-comp-bio/dos_connect
 
-Download DOS data via the command line.
+Download DRS data via the command line.
 https://github.com/david4096/dos-downloader
 
-Provides GA4GH DOS methods for data in NCI GDC
+Provides GA4GH DRS methods for data in NCI GDC
 https://github.com/david4096/dos-gdc-lambda/
 Service available at https://dos-gdc.ucsc-cgp-dev.org
 
