@@ -66,6 +66,15 @@ https://github.com/david4096/dos-gdc-lambda/
 If a security issue with any of the above specifications is realised please send an email to 
 <security-notification@ga4gh.org> detailing your concerns.
 
+### HubFlow and Contributions
+
+The way to contribute development effort and code to the project is via
+GitHub pull requests. GitHub provides a nice [overview on how to create
+a pull
+request](https://help.github.com/articles/creating-a-pull-request).  See the CONTRIBUTING.md document in each schema repo.  We follow [HubFlow](https://datasift.github.io/gitflow/) which means we use
+a feature branch strategy with pull requests always going to `develop`
+and releases happening from `master`.
+
 ### WES v1.0 / Testbed Voting Procedure
 For the current phase of development there is a procedure in place to approve changes related to WES and for it's 1.0 release. The issues and PRs are available to view on the [WES GitHub Site](https://github.com/ga4gh/workflow-execution-service-schemas/issues).
 
