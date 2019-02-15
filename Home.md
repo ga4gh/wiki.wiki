@@ -14,7 +14,7 @@ Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward Op
 
 ### Tool Registry Service (TRS)
 
-Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows.
+Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. This group is led by Denis Yuen and Susheel Varma.
 
 Repo: https://github.com/ga4gh/tool-registry-schemas
 
@@ -22,7 +22,7 @@ Primary Implementation: Dockstore.org, https://dockstore.org
 
 ### Task Execution Service (TES)
 
-Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way.
+Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way. This group is led by Angel Pizarro and Susheel Varma.
 
 Repo: https://github.com/ga4gh/task-execution-schemas
 
@@ -30,7 +30,7 @@ Primary Implementation: Funnel, https://github.com/ohsu-comp-bio/funnel
 
 ### Workflow Execution Service (WES)
 
-Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way.
+Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way. This group is led by James Eddy.
 
 Repo: https://github.com/ga4gh/workflow-execution-schemas
 
@@ -42,7 +42,7 @@ https://github.com/Consonance/consonance
 
 ### Data Repository Service (DRS)
 
-Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way.
+Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. This work is currently co-ordinated by the Work Stream leads.
 
 Repo: https://github.com/ga4gh/data-repository-service-schemas
 
