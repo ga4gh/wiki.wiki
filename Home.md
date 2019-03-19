@@ -121,6 +121,10 @@ Or join by phone:
 
 ## Past Meetings
 
+### GA4GH 6th Plenary in Basel, Switzerland
+
+See [this site](https://www.ga4gh.org/event/ga4gh-6th-plenary/) for more info.
+
 ### GA4GH 5th Plenary in Orlando
 
 This meeting happened Oct 15-17th and the Cloud Work Stream had a breakout session for most of the 15th.
