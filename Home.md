@@ -18,7 +18,7 @@ Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. 
 
 Repo: https://github.com/ga4gh/tool-registry-schemas
 
-Primary Implementation: Dockstore.org, https://dockstore.org
+Primary Implementations: [Dockstore.org](https://dockstore.org) and [Biocontainers.pro](https://biocontainers.pro/#/)
 
 ### Task Execution Service (TES)
 
