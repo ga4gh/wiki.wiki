@@ -14,11 +14,13 @@ Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward Op
 
 ### Tool Registry Service (TRS)
 
-Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. This group is led by Denis Yuen and Susheel Varma.
+Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. 
 
-Repo: https://github.com/ga4gh/tool-registry-schemas
+**Champions**: Denis Yuen and Susheel Varma.
 
-Primary Implementations: [Dockstore.org](https://dockstore.org) and [Biocontainers.pro](https://biocontainers.pro/#/)
+**Repo**: https://github.com/ga4gh/tool-registry-schemas
+
+**Primary Implementations**: [Dockstore.org](https://dockstore.org) and [Biocontainers.pro](https://biocontainers.pro/#/)
 
 ### Task Execution Service (TES)
 
