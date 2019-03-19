@@ -50,7 +50,7 @@ https://github.com/Consonance/consonance
 
 Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
 
-**Champions**: This work is currently co-ordinated by the Work Stream leads.
+**Champions**: This work is currently co-ordinated by the Work Stream leads Brian O'Connor and David Glazer.
 
 **Repo**: https://github.com/ga4gh/data-repository-service-schemas
 
