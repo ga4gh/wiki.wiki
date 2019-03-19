@@ -42,29 +42,25 @@ Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnost
 
 **Primary Implementations**: https://github.com/common-workflow-language/workflow-service
 
-Other Resources:
+**Other Resources**:
 Core consonance utilities for scheduling, reporting on, and provisioning VMs for workflows
 https://github.com/Consonance/consonance
 
 ### Data Repository Service (DRS)
 
-Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. This work is currently co-ordinated by the Work Stream leads.
+Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
 
-Repo: https://github.com/ga4gh/data-repository-service-schemas
+**Champions**: This work is currently co-ordinated by the Work Stream leads.
 
-Other Implementations: 
-Observe various data stores and provide a DRS interface for access.
-https://github.com/ohsu-comp-bio/dos_connect
+**Repo**: https://github.com/ga4gh/data-repository-service-schemas
 
-Download DRS data via the command line.
-https://github.com/david4096/dos-downloader
+**Implementations**: 
 
-Provides GA4GH DRS methods for data in NCI GDC
-https://github.com/david4096/dos-gdc-lambda/
-Service available at https://dos-gdc.ucsc-cgp-dev.org
+* [DOS Connect](https://github.com/ohsu-comp-bio/dos_connect): Observe various data stores and provide a DRS interface for access.
 
-Access Genomic Data Commons data using GA4GH libraries
-https://github.com/david4096/dos-gdc-lambda/
+* [DOS Downloader](https://github.com/david4096/dos-downloader): Download DRS data via the command line.
+
+* [DOS GDC Lambda](https://github.com/david4096/dos-gdc-lambda/): Provides GA4GH DRS methods for data in NCI GDC. Service available at https://dos-gdc.ucsc-cgp-dev.org.  Access Genomic Data Commons data using GA4GH libraries.
 
 ## Standards Maintenance
 
@@ -81,24 +77,24 @@ request](https://help.github.com/articles/creating-a-pull-request).  See the CON
 a feature branch strategy with pull requests always going to `develop`
 and releases happening from `master`.
 
-### WES v1.0 / Testbed Voting Procedure
-For the current phase of development there is a procedure in place to approve changes related to WES and for it's 1.0 release. The issues and PRs are available to view on the [WES GitHub Site](https://github.com/ga4gh/workflow-execution-service-schemas/issues).
+### Voting Process for PRs
 
-Changes for the release are to be approved by four developers - Marcus Kinsella (HCA), Jeff Gentry (Broad Institute), James Eddy (Sage Bionetworks), Peter Amstutz (Veritas Genetics). In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
-
-### Long Term Voting Process
-GA4GH has a number of Driver Projects. Each of those associated with the Cloud Work Stream will nominate a representative. None of these may vote against a proposed change for it to proceed. In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
+See individual schema repos for more details.  In short, the GA4GH has a number of Driver Projects, each of those associated with the Cloud Work Stream will nominate a representative. When a PR is up for a vote the Driver Project representatives will be notified over email and a note made in the PR.  This starts a timer until the PR is accepted or rejected.  None of the Driver representatives may vote against a proposed change for it to proceed. In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
 
 ## Our Multi-year Plan
 
 See this [document](https://docs.google.com/document/d/1p7j0AY5CoiQccMTYnjC66OatDau50mbu6xW7cTNPoaI/edit) that describes our plans for the next couple years.
 
-## GA4GH-DREAM Infrastructure Challenges
+## GA4GH-DREAM Infrastructure Challenges, API Test Beds, and Registries
 
 We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) to test our API standards and workflow sharing process.  Essentially, we are attempting to demonstrate API and process FAIR-compliance.  This is a multi-phase effort with the first two challenges focusing on tool and workflow portability and reproducibility.
 
 * [Tool Execution Challenge](http://synapse.org/GA4GHToolExecutionChallenge)
 * [Workflow Execution Challenge](https://www.synapse.org/WorkflowChallenge)
+
+We also work closely with our Driver Projects through "Test Beds" that are focused efforts to demonstrate conformance of API implementations with the specifications.
+
+Ultimately we want to have regular API verifications running and a registry where users can see the available services that are conforming to the specifications.  This can be used by researchers to see what services are available and used by implementers to see what software is available for deployment that supports the GA4GH APIs.
 
 ## Meetings
 
