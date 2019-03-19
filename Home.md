@@ -106,7 +106,7 @@ We have a weekly call on Mondays at 10am Pacific time (7am Pacific time on the f
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
 * [Current Agendas and notes](https://w3id.org/ga4gh/minutes/cloud)
 * [2018 Jan-Oct Agendas and notes](https://docs.google.com/document/d/1UyXjHAaqYew4WwgdbJoJCLiWIBslsgWi89GT0xPkI4E/edit#), [2017 Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8), old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
-* [Upcoming talks](http://signupgenius.com/go/30e044da4ab2ea2fb6-sign ): please sign up here if you would like to lead a discussion!
+* Upcoming talks: please email Rishi Nag [mailto:rishi.nag@ga4gh.org] if you want to get on the weekly agenda.
 
 Call-in information:
 
