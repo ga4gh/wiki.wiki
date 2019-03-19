@@ -16,7 +16,7 @@ Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward Op
 
 Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. 
 
-**Champions**: Denis Yuen and Susheel Varma.
+**Champions**: This group is led by Denis Yuen and Susheel Varma.
 
 **Repo**: https://github.com/ga4gh/tool-registry-schemas
 
@@ -24,19 +24,23 @@ Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows.
 
 ### Task Execution Service (TES)
 
-Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way. This group is led by Angel Pizarro and Susheel Varma.
+Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way. 
 
-Repo: https://github.com/ga4gh/task-execution-schemas
+**Champions**: This group is led by Angel Pizarro and Susheel Varma.
 
-Primary Implementation: Funnel, https://github.com/ohsu-comp-bio/funnel
+**Repo**: https://github.com/ga4gh/task-execution-schemas
+
+**Primary Implementation**: Funnel, https://github.com/ohsu-comp-bio/funnel
 
 ### Workflow Execution Service (WES)
 
-Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way. This group is led by James Eddy.
+Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way. 
 
-Repo: https://github.com/ga4gh/workflow-execution-schemas
+**Champion**: This group is led by James Eddy.
 
-Primary Implementation: https://github.com/common-workflow-language/workflow-service
+**Repo**: https://github.com/ga4gh/workflow-execution-schemas
+
+**Primary Implementations**: https://github.com/common-workflow-language/workflow-service
 
 Other Resources:
 Core consonance utilities for scheduling, reporting on, and provisioning VMs for workflows
