@@ -6,7 +6,7 @@ These standards are really inspired by large-scale, distributed compute projects
 
 ## Presentation
 
-See this [presentation](https://docs.google.com/presentation/d/1o_ZDTGVS243pNu_CKJqW1krPHvq5-mCjkLzbT3Lx7bA/edit#slide=id.p) for an overview of what we do.
+See this [presentation](https://docs.google.com/presentation/d/1_MFTCw1uDrFNtbki2Nvyh2I2IYOlQKTHmrZgMTspdm4/edit#slide=id.g54dc8a46d6_0_0) from March of 2019 for an overview of what we do.
 
 ## Standards
 
