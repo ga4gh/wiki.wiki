@@ -2,7 +2,7 @@
 
 This is a wiki space for the [GA4GH](https://www.ga4gh.org/) Cloud Work Stream.  Our group focuses on API standards (and implementations from our partner Driver projects and other community members) that make it easier to "send the algorithms to the data".  Specifically, we have 4 API standards that allow you to share tools/workflows (TRS), execute individual jobs on clouds using a standard API (TES), run full CWL/WDL workflows on execution platforms (WES), and read/write data objects across clouds in an agnostic way (DRS). 
 
-These standards are really inspired by large-scale, distributed compute projects including, for example, [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds via common and consistent API interfaces.  The net effect is highly portable analysis code that ultimately enables "[FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/)" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
+These standards are really inspired by large-scale, distributed compute projects including, for example, [PCAWG](https://pcawg.icgc.org).  Efforts such as these are characterized by data living in many different cloud environments, compute needing to be done across these cloud locations, and a motivation for working with disparate clouds via common and consistent API interfaces.  The net effect is a highly portable analysis code that ultimately enables "[FAIR](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792175/)" science, e.g. findable, accessible, interoperable, and reproducible tools, workflows, and datasets.
 
 ## Presentation
 
@@ -43,18 +43,18 @@ Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnost
 **Primary Implementations**: https://github.com/common-workflow-language/workflow-service
 
 **Other Resources**:
-Core consonance utilities for scheduling, reporting on, and provisioning VMs for workflows
+Core consonance utilities for scheduling, reporting on and provisioning VMs for workflows
 https://github.com/Consonance/consonance
 
 ### Data Repository Service (DRS)
 
-Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
+Formerly Data Repository Service (DRS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
 
-**Champions**: This work is currently co-ordinated by the Work Stream leads Brian O'Connor and David Glazer.
+**Champions**: This work is currently coordinated by the WorkStream leads Brian O'Connor and David Glazer.
 
 **Repo**: https://github.com/ga4gh/data-repository-service-schemas
 
-**Implementations**: 
+**Past Implementations (Based on DOS)**: 
 
 * [DOS Connect](https://github.com/ohsu-comp-bio/dos_connect): Observe various data stores and provide a DRS interface for access.
 
@@ -79,7 +79,7 @@ and releases happening from `master`.
 
 ### Voting Process for PRs
 
-See individual schema repos for more details.  In short, the GA4GH has a number of Driver Projects, each of those associated with the Cloud Work Stream will nominate a representative. When a PR is up for a vote the Driver Project representatives will be notified over email and a note made in the PR.  This starts a timer until the PR is accepted or rejected.  None of the Driver representatives may vote against a proposed change for it to proceed. In addition they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
+See individual schema repos for more details.  In short, the GA4GH has a number of Driver Projects, each of those associated with the Cloud Work Stream will nominate a representative. When a PR is up for a vote the Driver Project representatives will be notified over email and a note made in the PR.  This starts a timer until the PR is accepted or rejected.  None of the Driver representatives may vote against a proposed change for it to proceed. In addition, they must not be overridden by the Cloud Work Stream Leads, Brian O'Connor and David Glazer.
 
 ## Our Multi-year Plan
 
@@ -100,7 +100,7 @@ Ultimately we want to have regular API verifications running and a registry wher
 
 ### Weekly Work Stream Meeting
 
-We have a weekly call on Mondays at variable times to accomadate various timezones:
+We have a weekly call on Mondays at variable times to accommodate various timezones:
 
 * 7am Pacific time on the first Monday of every month
 * 10am Pacific time on the second and third Monday of every month
@@ -139,7 +139,7 @@ This meeting happened Oct 15-17th and the Cloud Work Stream had a breakout sessi
 
 For our agenda see [here](https://docs.google.com/document/d/1v-hTt-ZUtxJpk8kjOqU7-IyasIMkU5A0kNLkDbzKhZY/edit)
 
-For the general conference agenda see [here](https://broadinstitute.swoogo.com/ga4gh5thplenary/agenda)
+For the general conference, agenda see [here](https://broadinstitute.swoogo.com/ga4gh5thplenary/agenda)
 
 If you were not able to attend you can watch the Plenary recording [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ)
 
