@@ -129,6 +129,10 @@ Or join by phone:
 
 ## Past Meetings
 
+### GA4GH Connect in Hinxton, April 2019
+
+See [Cloud @ GA4GH Connect 2019 Hinxton](https://docs.google.com/document/d/1XsYCMG2JkJen-ZjPAcy7c9RfA41wbzAmXBkB3iQm6PI/edit#heading=h.em5st38cwrw7)
+
 ### GA4GH 6th Plenary in Basel, Switzerland
 
 See [this site](https://www.ga4gh.org/event/ga4gh-6th-plenary/) for more info.
