@@ -48,7 +48,7 @@ https://github.com/Consonance/consonance
 
 ### Data Repository Service (DRS)
 
-Formerly Data Repository Service (DRS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
+Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
 
 **Champions**: This work is currently coordinated by the WorkStream leads Brian O'Connor and David Glazer.
 
@@ -112,7 +112,7 @@ We invite anyone interested in these standards and/or the systems that implement
 * [Google Group](https://groups.google.com/a/genomicsandhealth.org/forum/?hl=en-GB#!forum/ga4gh-cloud) for discussion and meeting announcements
 * [Current Agendas and notes](https://w3id.org/ga4gh/minutes/cloud)
 * [2018 Jan-Oct Agendas and notes](https://docs.google.com/document/d/1UyXjHAaqYew4WwgdbJoJCLiWIBslsgWi89GT0xPkI4E/edit#), [2017 Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8), old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
-* Upcoming talks: please email [Rishi Nag](mailto:rishi.nag@ga4gh.org) if you want to get on the weekly agenda.
+* Upcoming talks: please email [Rishi Nag](mailto:rishi.nag@ga4gh.org) if you want to get on the weekly agenda. Check [the Cloud Meeting topics spreadsheet](https://docs.google.com/spreadsheets/d/1zIXurW0MbQ2rlnWCfFQjEHmjF2ShrQb8r8otlDA4MO8/edit?usp=sharing) for slots
 
 Call-in information:
 
