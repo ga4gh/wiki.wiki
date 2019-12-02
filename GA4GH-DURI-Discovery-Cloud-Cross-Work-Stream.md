@@ -6,6 +6,12 @@ This is a wiki space for the [GA4GH](https://www.ga4gh.org/) DURI/Discovery/Clou
 
 See the [Cross Work Stream Charter](https://docs.google.com/document/d/1FWuC1n4G3K9_cyr-ng0bgf8wtpEBsEZCR6beEvacOg8/edit#heading=h.xamm88lnegt7) for more information about our goals.  This charter is a work in progress.
 
+## Co-Leads
+
+* Max Barkley (Discovery)
+* Craig Voisin (DURI)
+* Brian O'Connor (Cloud)
+
 ## Bi-Weekly Meeting
 
 We meet every other week in order to facilitate the cross-work stream efforts.  You can find our latest meeting minutes [here](https://www.google.com/url?q=https://docs.google.com/document/d/1RAjgMuFs-YRhmtEaBDKD2_NOmmj6VV5hyqzIkCL8cuM/edit%23heading%3Dh.t2adm0gua505&sa=D&ust=1575700904263000&usg=AOvVaw22Z4EgC_d2ahd1eNyqnx38)
