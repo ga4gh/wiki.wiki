@@ -102,7 +102,6 @@ Ultimately we want to have regular API verifications running and a registry wher
 
 We have a weekly call on Mondays at variable times to accommodate various timezones:
 
-* 7am Pacific time on the first Monday of every month
 * 10am Pacific time on the second and third Monday of every month
 * 2pm Pacific time on the last Monday of every month
 
@@ -114,18 +113,7 @@ We invite anyone interested in these standards and/or the systems that implement
 * [2018 Jan-Oct Agendas and notes](https://docs.google.com/document/d/1UyXjHAaqYew4WwgdbJoJCLiWIBslsgWi89GT0xPkI4E/edit#), [2017 Agendas and notes](https://docs.google.com/document/d/1c9r3TAchnM1DUeKNizqspApJ-LLN_kXoJjoewfeOS60/edit?ts=59f74703#heading=h.bfm4lckrdcs8), old [Agendas and notes](https://docs.google.com/document/d/1kP7FzDJ9B7j7GMGeEiGZJazPLF4Z1p8K1a3FJazPigc/edit) from the Containers and Workflows Task Team)
 * Upcoming talks: please email [Rishi Nag](mailto:rishi.nag@ga4gh.org) if you want to get on the weekly agenda. Check [the Cloud Meeting topics spreadsheet](https://docs.google.com/spreadsheets/d/1zIXurW0MbQ2rlnWCfFQjEHmjF2ShrQb8r8otlDA4MO8/edit?usp=sharing) for slots
 
-Call-in information:
-
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/6971797978
-
-Or join by phone: 
-
-     +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll) 
-     +1 855 880 1246 (US Toll Free) 
-     +1 877 369 0926 (US Toll Free) 
-
-     Meeting ID: 697 179 7978
-     International numbers available:  https://zoom.us/zoomconference?m=NeOyn9NS9Yq9PWkltnbNQCVIXfGIKOTG 
+Dial-in details for the calls are available on request to [Rishi Nag](mailto:rishi.nag@ga4gh.org)
 
 ## Past Meetings
 
