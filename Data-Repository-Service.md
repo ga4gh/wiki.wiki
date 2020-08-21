@@ -1,6 +1,7 @@
 # Data Repository Service (DRS) API
+**Human Readable Format**: [Data Repository Service API v1.1.0](https://ga4gh.github.io/data-repository-service-schemas/preview/release/drs-1.1.0/docs/)
 
-**API is available in the following Repository**: [https://github.com/ga4gh/data-repository-service-schemas]
+**The source API is available in the following Repository**: [Data Repository Service API repo](https://github.com/ga4gh/data-repository-service-schemas)
 
 ## Introduction
 
