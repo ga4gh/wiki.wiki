@@ -12,55 +12,11 @@ See this [presentation](https://docs.google.com/presentation/d/1_MFTCw1uDrFNtbki
 
 Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward OpenAPI 3.0) in repositories within the GA4GH GitHub organization:
 
-### Tool Registry Service (TRS)
+* [Data Repository Service API](https://github.com/ga4gh/wiki/wiki/Data-Repository-Service) - DRS API
+* [Tool Registry Service API](https://github.com/ga4gh/wiki/wiki/Tool-Registry-Service) - TRS API
+* [Task Execution Service API](https://github.com/ga4gh/wiki/wiki/Task-Execution-Service) - TES API
+* [Workflow Execution Service API](https://github.com/ga4gh/wiki/wiki/Workflow-Execution-Service) - WES API
 
-Share CWL/WDL-described, Docker-based tools as well as CWL/WDL-based workflows. 
-
-**Champions**: This group is led by Denis Yuen and Susheel Varma.
-
-**Repo**: https://github.com/ga4gh/tool-registry-schemas
-
-**Primary Implementations**: [Dockstore.org](https://dockstore.org) and [Biocontainers.pro](https://biocontainers.pro/#/)
-
-### Task Execution Service (TES)
-
-Run CWL/WDL-described, Docker-based tools on compute VMs in a cloud-agnostic way. 
-
-**Champions**: This group is led by Angel Pizarro and Susheel Varma.
-
-**Repo**: https://github.com/ga4gh/task-execution-schemas
-
-**Primary Implementation**: Funnel, https://github.com/ohsu-comp-bio/funnel
-
-### Workflow Execution Service (WES)
-
-Run CWL/WDL-based workflows on workflow execution platforms in a platform-agnostic way. 
-
-**Champion**: This group is led by James Eddy.
-
-**Repo**: https://github.com/ga4gh/workflow-execution-schemas
-
-**Primary Implementations**: https://github.com/common-workflow-language/workflow-service
-
-**Other Resources**:
-Core consonance utilities for scheduling, reporting on and provisioning VMs for workflows
-https://github.com/Consonance/consonance
-
-### Data Repository Service (DRS)
-
-Formerly Data Object Service (DOS), DRS provides read and write data objects across object stores in a cloud-agnostic way. 
-
-**Champions**: This work is currently coordinated by the WorkStream leads Brian O'Connor and David Glazer.
-
-**Repo**: https://github.com/ga4gh/data-repository-service-schemas
-
-**Past Implementations (Based on DOS)**: 
-
-* [DOS Connect](https://github.com/ohsu-comp-bio/dos_connect): Observe various data stores and provide a DRS interface for access.
-
-* [DOS Downloader](https://github.com/david4096/dos-downloader): Download DRS data via the command line.
-
-* [DOS GDC Lambda](https://github.com/david4096/dos-gdc-lambda/): Provides GA4GH DRS methods for data in NCI GDC. Service available at https://dos-gdc.ucsc-cgp-dev.org.  Access Genomic Data Commons data using GA4GH libraries.
 
 ## Standards Maintenance
 
@@ -70,12 +26,7 @@ If a security issue with any of the above specifications is realised please send
 
 ### HubFlow and Contributions
 
-The way to contribute development effort and code to the project is via
-GitHub pull requests. GitHub provides a nice [overview on how to create
-a pull
-request](https://help.github.com/articles/creating-a-pull-request).  See the CONTRIBUTING.md document in each schema repo.  We follow [HubFlow](https://datasift.github.io/gitflow/) which means we use
-a feature branch strategy with pull requests always going to `develop`
-and releases happening from `master`.
+The way to contribute development effort and code to the project is via GitHub pull requests. GitHub provides a nice [overview on how to create a pull request](https://help.github.com/articles/creating-a-pull-request).  See the CONTRIBUTING.md document in each schema repo.  We follow [HubFlow](https://datasift.github.io/gitflow/) which means we use a feature branch strategy with pull requests always going to `develop` and releases happening from `master`.
 
 ### Voting Process for PRs
 
@@ -84,17 +35,6 @@ See individual schema repos for more details.  In short, the GA4GH has a number 
 ## Our Multi-year Plan
 
 See this [document](https://docs.google.com/document/d/1p7j0AY5CoiQccMTYnjC66OatDau50mbu6xW7cTNPoaI/edit) that describes our plans for the next couple years.
-
-## GA4GH-DREAM Infrastructure Challenges, API Test Beds, and Registries
-
-We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) to test our API standards and workflow sharing process.  Essentially, we are attempting to demonstrate API and process FAIR-compliance.  This is a multi-phase effort with the first two challenges focusing on tool and workflow portability and reproducibility.
-
-* [Tool Execution Challenge](http://synapse.org/GA4GHToolExecutionChallenge)
-* [Workflow Execution Challenge](https://www.synapse.org/WorkflowChallenge)
-
-We also work closely with our Driver Projects through "Test Beds" that are focused efforts to demonstrate conformance of API implementations with the specifications.
-
-Ultimately we want to have regular API verifications running and a registry where users can see the available services that are conforming to the specifications.  This can be used by researchers to see what services are available and used by implementers to see what software is available for deployment that supports the GA4GH APIs.
 
 ## Meetings
 
@@ -135,3 +75,13 @@ For the general conference, agenda see [here](https://broadinstitute.swoogo.com/
 
 If you were not able to attend you can watch the Plenary recording [here](https://www.youtube.com/channel/UCmCg1AcAY_qHXfOhePAFAeQ)
 
+## GA4GH-DREAM Infrastructure Challenges, API Test Beds, and Registries
+
+We are working closely with the [DREAM Challenges](http://dreamchallenges.org/) to test our API standards and workflow sharing process.  Essentially, we are attempting to demonstrate API and process FAIR-compliance.  This is a multi-phase effort with the first two challenges focusing on tool and workflow portability and reproducibility.
+
+* [Tool Execution Challenge](http://synapse.org/GA4GHToolExecutionChallenge)
+* [Workflow Execution Challenge](https://www.synapse.org/WorkflowChallenge)
+
+We also work closely with our Driver Projects through "Test Beds" that are focused efforts to demonstrate conformance of API implementations with the specifications.
+
+Ultimately we want to have regular API verifications running and a registry where users can see the available services that are conforming to the specifications.  This can be used by researchers to see what services are available and used by implementers to see what software is available for deployment that supports the GA4GH APIs.
