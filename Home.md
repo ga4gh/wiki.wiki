@@ -57,6 +57,10 @@ Dial-in details for the calls are available on request to [Rishi Nag](mailto:ris
 
 ## Past Meetings
 
+### GA4GH Connect, October 12-14th 2021
+
+Our yearly meeting focused on collaboration across Work Streams and Driver Projects and for contributors to advance work on the GA4GH Strategic Roadmap.  For more information see the [event website](https://events.ga4gh.org/event/3cee89a4-14b1-4f1d-9c94-eedb06590f0a/summary).
+
 ### GA4GH Plenary, September 28-29th 2021
 
 See the [event page](https://web.cvent.com/event/3ab1e639-7c88-4863-87fa-297e022e79a0/summary?utm_campaign=9th%20Plenary&utm_medium=email&_hsmi=2&_hsenc=p2ANqtz--3v-Ww33jdB69IXxEp5tGZ29ZFtoeHr5GjiXXWQgca9gCYEh8QO1Dzkuw-yyB0KUrWLwvTVuw3eotGhKd527xSblEKFw&utm_content=2&utm_source=hs_email) for more information
