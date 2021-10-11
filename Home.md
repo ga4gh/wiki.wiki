@@ -10,7 +10,7 @@ See this [presentation](https://docs.google.com/presentation/d/1_MFTCw1uDrFNtbki
 
 ## Standards
 
-Our API standards are defined in Swagger YAML/OpenAPI 2.0 (with an eye toward OpenAPI 3.0) in repositories within the GA4GH GitHub organization:
+Our API standards are defined in OpenAPI 3.0 in repositories within the GA4GH GitHub organization:
 
 * [Data Repository Service API](https://github.com/ga4gh/wiki/wiki/Data-Repository-Service) - DRS API
 * [Tool Registry Service API](https://github.com/ga4gh/wiki/wiki/Tool-Registry-Service) - TRS API
