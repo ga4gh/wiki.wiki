@@ -57,6 +57,10 @@ Dial-in details for the calls are available on request to [Rishi Nag](mailto:ris
 
 ## Past Meetings
 
+### GA4GH Plenary, September 28-29th 2021
+
+See the [event page](https://web.cvent.com/event/3ab1e639-7c88-4863-87fa-297e022e79a0/summary?utm_campaign=9th%20Plenary&utm_medium=email&_hsmi=2&_hsenc=p2ANqtz--3v-Ww33jdB69IXxEp5tGZ29ZFtoeHr5GjiXXWQgca9gCYEh8QO1Dzkuw-yyB0KUrWLwvTVuw3eotGhKd527xSblEKFw&utm_content=2&utm_source=hs_email) for more information
+
 ### GA4GH Connect in Hinxton, April 2019
 
 See [Cloud @ GA4GH Connect 2019 Hinxton](https://docs.google.com/document/d/1XsYCMG2JkJen-ZjPAcy7c9RfA41wbzAmXBkB3iQm6PI/edit#heading=h.em5st38cwrw7)
