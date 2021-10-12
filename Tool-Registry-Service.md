@@ -16,9 +16,9 @@ The following are examples of deployments. These may be behind access firewalls 
 
 ## Management
 
-### Leadership
+### Champion
 
-This group is lead by Denis Yuen and Susheel Verma
+This group is lead by Denis Yuen
 
 ### API Update Procedure
 The procedure to update is outlined in the [Contributing Doc in the repository](https://github.com/ga4gh/tool-registry-service-schemas/blob/develop/CONTRIBUTING.md)
